@@ -2,17 +2,18 @@ Welcome to the dsp-nurho.github.io wiki!
 
 ***
 
-This wiki is for two types of people. First, the people who are merely visiting the site - welcome! This is the source code for the website found at www.dsp-nurho.com. The rest of this page will be an overview on how the site works, for the average  user. If you would like to learn about specifics, please visit the Development tab. Second, the people who are the new Webmasters or Directors of Technology of Delta Sigma Pi - Nu Rho: congratulations! Please click on the Webmaster tab for further information on how to navigate and edit the site. 
+This wiki is for two types of people. First, the people who are merely visiting the site - welcome! This is the source code for the website found at www.dsp-nurho.com. The rest of this page will be an overview on how the site works, for the average  user. If you would like to learn about specifics, please visit the Development tab. Second, the people who are the new Webmasters or Directors of Technology of Delta Sigma Pi - Nu Rho: congratulations! Please click on the Development tab for further information on how to navigate and edit the site. 
 
 ***
 
 **Visitors:**
 Hello! Delta Sigma Pi is a professional fraternity organized to foster the study of business in universities. I first created this site for two reasons.
-1. hi
+
 1. The previous site was on Wordpress, which has a wide variety of disadvantages. 
 2. The purpose of the fraternity is to help you develop your abilities. To that end, I hoped to expand and develop my skills in coding to make up for the lack of improvement in the Computer Science field during pledging. 
 
 **Disadvantages of Wordpress:**
+
 1. Wordpress is primarily a blogging site. Now, this isn't inherently a con. However, this does mean that Wordpress is very focused in one type of website and therefore has great support for it. This comes with a tradeoff - Wordpress is exceedingly lacking for pretty much every other type of website. If I want to create a new feature, I must either create a new plugin for Wordpress (adhering to the constraints of Wordpress), or learning to use an entirely new plugin for Wordpress (each of which is more confusing than the last).
 2. Customizability is an extremely important aspect for any developer. During my pledge term, the Webmasters of the time tried to add an apply button, and it ended horribly. There was a giant rectangle on the bottom of the page, and it didn't lead anywhere. This then impedes the marketing team and designers from exercising their full range of ability and ultimately prevents anyone from showcasing the best of their abilities. 
 
