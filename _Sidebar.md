@@ -1,6 +1,9 @@
 ## Resources
-1. www.google.com 
-2. www.stackoverflow.com
+1. [Free Code Camp](http://www.freecodecamp.com/)
+2. [Stack Overflow](www.stackoverflow.com)
+3. [Bootstrap](http://getbootstrap.com/)
+4. [Homebrew](http://brew.sh/)
+5. [Shell Commands](http://csiflabs.cs.ucdavis.edu/~ssdavis/40/UNIX%20Lecture%20Notes%20(BASH).pdf)
 
 ***
 
