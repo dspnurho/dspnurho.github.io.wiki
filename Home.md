@@ -7,7 +7,9 @@ This wiki is for two types of people. First, the people who are merely visiting 
 ***
 
 **Visitors:**
-Hello! Delta Sigma Pi is a professional fraternity organized to foster the study of business in universities. I first created this site for two reasons. (1) The previous site was on Wordpress, which has a wide variety of disadvantages. (2) The purpose of the fraternity is to help you develop your abilities. To that end, I hoped to expand and develop my skills in coding to make up for the lack of improvement in the Computer Science field during pledging. 
+Hello! Delta Sigma Pi is a professional fraternity organized to foster the study of business in universities. I first created this site for two reasons. 
+1. The previous site was on Wordpress, which has a wide variety of disadvantages. 
+2. The purpose of the fraternity is to help you develop your abilities. To that end, I hoped to expand and develop my skills in coding to make up for the lack of improvement in the Computer Science field during pledging. 
 
 **Disadvantages of Wordpress:**
 1. Wordpress is primarily a blogging site. Now, this isn't inherently a con. However, this does mean that Wordpress is very focused in one type of website and therefore has great support for it. This comes with a tradeoff - Wordpress is exceedingly lacking for pretty much every other type of website. If I want to create a new feature, I must either create a new plugin for Wordpress (adhering to the constraints of Wordpress), or learning to use an entirely new plugin for Wordpress (each of which is more confusing than the last).
