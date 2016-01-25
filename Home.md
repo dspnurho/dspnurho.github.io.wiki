@@ -7,7 +7,8 @@ This wiki is for two types of people. First, the people who are merely visiting 
 ***
 
 **Visitors:**
-Hello! Delta Sigma Pi is a professional fraternity organized to foster the study of business in universities. I first created this site for two reasons. 
+Hello! Delta Sigma Pi is a professional fraternity organized to foster the study of business in universities. I first created this site for two reasons.
+1. hi
 1. The previous site was on Wordpress, which has a wide variety of disadvantages. 
 2. The purpose of the fraternity is to help you develop your abilities. To that end, I hoped to expand and develop my skills in coding to make up for the lack of improvement in the Computer Science field during pledging. 
 
