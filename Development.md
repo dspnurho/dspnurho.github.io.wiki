@@ -1,7 +1,7 @@
 > Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live - John Woods
 
 Welcome to the Development Page! This page is broken into four suggestions, each targeted for a different level of competency. All of them are about Front end development; I will create the Back end page later. Don't worry if you are not experienced enough to understand a section. If you really want to add a feature, I believe in you to learn how. 
-* [Beginners](#Beginners) - This is if you have no programming background whatsoever.
+* [[Beginners|#Beginners]] - This is if you have no programming background whatsoever.
 * [Intermediate](#Intermediate) - This is if you have a little experience with HTML/CSS. 
 * [Advanced](#Advanced) - This is what I'd consider myself to be, given that Delta Sigma Pi is a business fraternity. 
 * [Guru](#Guru) - you don't even need this page; edit to your heart's content. You will know if you're at this level.
@@ -10,6 +10,7 @@ Welcome to the Development Page! This page is broken into four suggestions, each
 ***
 
 **#Beginners**:
+#Beginners
 
 > Give a man a program, frustrate him for a day.
 > Teach a man to program, frustrate him for a lifetime. - Waseem Latif
@@ -46,12 +47,12 @@ This is a program that is incredibly important for all aspects of programming, n
 
 ***
 
-**#Intermediate**:
+**Intermediate**:
 
 ***
 
-**#Advanced**:
+**Advanced**:
 
 ***
 
-**#Guru**:
+**Guru**:
