@@ -6,11 +6,9 @@ Welcome to the Development Page! This page is broken into four suggestions, each
 * Advanced - This is what I'd consider myself to be, given that Delta Sigma Pi is a business fraternity. 
 * Guru - you don't even need this page; edit to your heart's content. You will know if you're at this level.
 
-
 ***
 
-**#Beginners**:
-#Beginners
+**Beginners**:
 
 > Give a man a program, frustrate him for a day.
 > Teach a man to program, frustrate him for a lifetime. - Waseem Latif
