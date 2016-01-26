@@ -47,6 +47,8 @@ This is a program that is incredibly important for all aspects of programming, n
 
 **Intermediate**:
 
+> People think that Web browsers are elegant computation platforms, and Web pages are light, fluffy things that you can edit in Notepad as you trade ironic comments with your friends in the coffee shop. _Nothing could be further from the truth_. A modern Web page is a catastrophe. It's like a scene from one of those apocalyptic medieval paintings that depicts what would happen if Galactus arrived: people are tumbling into fiery crevasses and lamenting various lamentable things and hanging from playground equipment that would not pass OSHA safety checks. - James Mickens in [To Wash It All Away](https://www.usenix.org/system/files/1403_02-08_mickens.pdf)
+
 Hello! If you are here, I am assuming that you have some knowledge about HTML, including how to edit it and view how it will look in a browser. If you don't yet know this, please read the Beginner section. In this section, I would like to cover 4 points. CSS, Version Control Flow, WorkFlow, and Basic JavaScript. 
 
 CSS:
