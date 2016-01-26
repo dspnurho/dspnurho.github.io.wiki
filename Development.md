@@ -3,3 +3,38 @@ Welcome to the Development Page! This page is broken into four suggestions, each
 * Intermediate - This is if you have a little experience with HTML/CSS. 
 * Advanced - This is what I'd consider myself to be, given that Delta Sigma Pi is a business fraternity. 
 * Guru - you don't even need this page; edit to your heart's content. You will know if you're at this level.
+
+> Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live - John Woods
+
+***
+
+**Beginners**:
+
+> Give a man a program, frustrate him for a day.
+> Teach a man to program, frustrate him for a lifetime. - Waseem Latif
+
+Hello! I'm proud of you for actually applying to maintain and update the website. By extension, it means I have somewhat succeeded in my pledge-term-long-goal of teaching everybody some CS. Hopefully it serves you well, as it has helped me. I like to think that from your point of view, there are two important options making up one important choice to understand. There are two 'types' of programming relevant to you. The first is the conventional, logic based programming. This is ubiquitous - it is how your computer makes decisions, how your toaster decides to give you something to put your jam on, and how your hopefully future Tesla decides to navigate you to your destination. The second is formatting and displaying data. In terms of the website, it is probably more important for you to learn this first. This way, when you have mastered getting certain elements on the website to show or hide, you will be able to fully focus on how the logic of programming works. Now, I don't typically say this, but for this use case, since you are likely not a Computer Science major, this option is the one that will allow you to work with the rest of the marketing team. However, if you are going for employability and feel that the website is fine as is, then I highly recommend learning the logic of programming. 
+
+The second option, which is the one I will introduce and elaborate on first, is composed of a markup language called HTML. Markups are different from programming languages in that they do not have logic. In this context, HTML has your content (the actual text or images). At this point in time, I will assume that you have no experience with Terminal or *nix shells, and will explain as if you have a Mac. Hopefully you are able to translate it over to PC if you have one, since this part is all pretty similar. 
+
+HTML:
+
+Let's start off with making a document. Create a new folder somewhere on your computer, and name it whatever you want. For my purposes, I will call this your home. Everything starts from here, and resides within this folder (or its subfolders). Create a new text document, with the ending .txt. Open this document, and type these lines:
+```
+<!doctype html>
+<html>
+</html>
+```
+Save and close the file, then rename the ending to .html. Finally, double click on the file - it should open up in your browser with the text you just typed. 
+
+***
+
+**Intermediate**:
+
+***
+
+**Advanced**:
+
+***
+
+**Guru**:
