@@ -1,10 +1,11 @@
+> Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live - John Woods
+
 Welcome to the Development Page! This page is broken into four suggestions, each targeted for a different level of competency. All of them are about Front end development; I will create the Back end page later. Don't worry if you are not experienced enough to understand a section. If you really want to add a feature, I believe in you to learn how. 
 * Beginners - This is if you have no programming background whatsoever.
 * Intermediate - This is if you have a little experience with HTML/CSS. 
 * Advanced - This is what I'd consider myself to be, given that Delta Sigma Pi is a business fraternity. 
 * Guru - you don't even need this page; edit to your heart's content. You will know if you're at this level.
 
-> Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live - John Woods
 
 ***
 
@@ -23,9 +24,17 @@ Let's start off with making a document. Create a new folder somewhere on your co
 ```
 <!doctype html>
 <html>
+<head>
+  <title>My First Webpage!</title>
+</head>
+<body>
+  <p>Hello World!</p>
+</body>
 </html>
 ```
 Save and close the file, then rename the ending to .html. Finally, double click on the file - it should open up in your browser with the text you just typed. 
+
+There are several aspects at play here. First, the file extension. All files are made out of bits; the file extension doesn't change anything. However, the file extension does tell the computer what program to open the file in. For instance, your computer likely has .html files open in your default browser, and has .txt open in your default txt program, say TextEdit or NotePad. Feel free to change the extension back and forth, opening the file in each respective program. It is also possible to right click, and select "open with" then choose a program. At this point I'd like to introduce a program called [Sublime Text](http://www.sublimetext.com). This is a widely used text editor for programmers - it has syntax highlighting (basically highlighting different important keywords), plugins, and is extremely quick and lightweight. 
 
 ***
 
