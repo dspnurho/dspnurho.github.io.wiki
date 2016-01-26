@@ -9,7 +9,7 @@ Welcome to the Development Page! This page is broken into four suggestions, each
 
 ***
 
-**Beginners**:
+**#Beginners**:
 
 > Give a man a program, frustrate him for a day.
 > Teach a man to program, frustrate him for a lifetime. - Waseem Latif
@@ -46,12 +46,12 @@ This is a program that is incredibly important for all aspects of programming, n
 
 ***
 
-**Intermediate**:
+**#Intermediate**:
 
 ***
 
-**Advanced**:
+**#Advanced**:
 
 ***
 
-**Guru**:
+**#Guru**:
