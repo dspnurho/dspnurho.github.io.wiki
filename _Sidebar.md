@@ -15,9 +15,6 @@
 * Fall 2015
   * Webmaster: Darien Poon and Kristina Nguyen 
   * Marketing Director: Courtney Chao
-
-***
-
 * Winter/Spring 2015
   * Webmaster: Leslie Chan and Henley Kuang
   * Marketing Director: Harrison Chi
