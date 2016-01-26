@@ -20,3 +20,4 @@
 
 * Winter/Spring 2015
   * Webmaster: Leslie Chan and Henley Kuang
+  * Marketing Director: Harrison Chi
