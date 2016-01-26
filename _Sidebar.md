@@ -11,7 +11,7 @@
 ## History
 * Winter/Spring 2016 [Initial Creation]
   * Directors of Technology (Renamed from Webmaster): [Vincent Yang](https://www.linkedin.com/in/vinyang) and Sarah Tao
-  * Marketing Director: Mary Serafin
+  * Marketing Director: [Mary Serafin](https://www.linkedin.com/in/mlserafin)
 * Fall 2015
   * Webmaster: Darien Poon and Kristina Nguyen 
   * Marketing Director: Courtney Chao
