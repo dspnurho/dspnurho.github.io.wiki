@@ -74,6 +74,7 @@ Typically, an import for a stylesheet will look like this, which will be inside 
 ```
 
 Version Control Flow:
+
   At this point, you should have a decent understanding of how Github works. If you don't, please go through the Atlassian tutorial for Github that can be found on the sidebar. For us, there are two primary aspects. First, you may edit the site through your own account or through the dsp-nurho Github account. If you are accessing through your own, then be sure to log into the dsp-nurho Github account to give yourself push permissions unless you want to send frequent pull requests. If you don't know what pull requests are, then I suggest you take this time to familiarize yourself with StackOverflow. It's a great resource. Second, there is the method of working with Github. Github has a concept called _branches_. Each branch represents a different state of the project. Typically, with two Webmasters, there will 3 branches. `master`, `[name_of_webmaster_1]`, and `[name_of_webmaster_2]`. Here is the workflow. First, copy the contents of master onto each webmaster's branch. You can do this with
 ```
 git branch new-feature-webmaster-1 (this makes the branch)
@@ -84,11 +85,16 @@ You work on your own branch to complete a feature so that half-completed code do
 git checkout master
 git merge new-feature-webmaster-1
 ```
-You may get merge conflicts, which occurs when multiple people have accessed and changed the same part of a file to different things. To resolve this, you must open the conflicted files and find the <<<< ====== and >>>> tags. These will indicate the content of each version. Github's Client has a built-in UI (User Interface) for solving this, as does Atlassian's Git Client. Overall, Git will take a while to get used to. However, it is far more beneficial than detrimental, especially once you master and understand how it works. Remember, the internet is your friend.  
+You may get merge conflicts, which occurs when multiple people have accessed and changed the same part of a file to different things. To resolve this, you must open the conflicted files and find the `<<<<<` `======` and `>>>>>` tags. These will indicate the content of each version. Github's Client has a built-in UI (User Interface) for solving this, as does Atlassian's Git Client. Overall, Git will take a while to get used to. However, it is far more beneficial than detrimental, especially once you master and understand how it works. Remember, the internet is your friend.  
 
 WorkFlow:
 
+There are three main ways to edit code for the website. The first is to use an IDE, or Integrated Development Environment. These take care of a large part of the grunt work for you such that you may focus on developing content. They also typically provide Debuggers, which are tools that help you find the errors in your code. Personally, I highly suggest WebStorm (by JetBrain). You can get a student account with your ucdavis.edu email to use it. Next, you might use a lightweight editor such as Sublime Text to edit code, then view the results in your browser. At this point, you probably use the Github Client to push and pull code, and switch back and forth between various branches. Finally, you have terminal. 
+> A GUI (graphical user interface) makes difficult things easier. A CLI (command line interface) makes impossible things possible. - Sean Davis
+With the terminal, I highly suggest using a *nix environment such as Linux or OSX. You can learn popular commands with the shell commands reference in the sidebar. This is the most powerful tool of all; it is perfectly possible to develop all your code here, open the file in browser to find out how it looks and then use the browser to debug. It is also possible to interact with Github purely through the command line. As a matter of fact, this is what I do. If you choose to take this path, I applaud you since the learning curve is quite steep but also extremely rewarding. As a word of advice, I highly recommend that you download Homebrew. This can be found in the side bar, but basically Homebrew will take care of the programming technologies that you need, and also take care of their dependencies for you (aka if Program A relies on Program B, can A find B?)
+
 Basic JavaScript:
+JavaScript is in charge of defining logic for the website, and can actually be used for both front end and back end development. In fact, this is what I am currently learning to do with `Meteor.js`. 
 
 ***
 
