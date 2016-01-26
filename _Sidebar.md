@@ -18,6 +18,5 @@
 
 ***
 
-* ???
-  * Webmaster: Henley Kuang
-  * Webmaster: Leslie Chan
+* Winter/Spring 2015
+  * Webmaster: Leslie Chan and Henley Kuang
