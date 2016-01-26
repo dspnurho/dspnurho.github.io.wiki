@@ -47,6 +47,49 @@ This is a program that is incredibly important for all aspects of programming, n
 
 **Intermediate**:
 
+Hello! If you are here, I am assuming that you have some knowledge about HTML, including how to edit it and view how it will look in a browser. If you don't yet know this, please read the Beginner section. In this section, I would like to cover 4 points. CSS, Version Control Flow, WorkFlow, and Basic JavaScript. 
+
+CSS:
+
+CSS stands for Cascading Style Sheets. This is the primary way in which you add different effects and features to your content - the HTML files. These are typically grouped in a `css/` folder, with each file styling various themes or aspects of a webpage. Generally, `css` pages look a little like this:
+```
+header {
+  color: #fff;
+  padding-top: 80px;
+  padding-bottom: 10vh; //Visual height
+}
+h3 {
+  color: #fe2;
+  font-align: center;
+}
+```
+The `//` denotes that the following content is a comment; it is ignored by the browser when the page is displayed. If you would like to have multi-line comments, you can start it with `/*` and end the comment with `*/`. For HTML, you comment by starting the comment with `<!--` and ending with `-->`. Keep in mind for HTML you cannot have nested comments. When one html page has multiple stylesheets (css files) affecting it, the order of imports or the rank of the element being changed affects which style takes precedence. I highly recommend Free Code Camp's tutorial on CSS, as it will give a strong understanding of how different CSS works. Additionally, imagine how you would create some style to be applied on many files. If you have x files all styled by the same sheet, then you can change the style for all x files through changing merely one! 
+Typically, an import for a stylesheet will look like this, which will be inside the `<head></head>`:
+``` 
+<head>
+  ...
+  <link rel="stylesheet" type="text/css" href="style.css"> <!-- The style.css is the path. If it is in the css folder, then it becomes href="css/style.css" -->
+  ...
+</head>
+```
+
+Version Control Flow:
+  At this point, you should have a decent understanding of how Github works. If you don't, please go through the Atlassian tutorial for Github that can be found on the sidebar. For us, there are two primary aspects. First, you may edit the site through your own account or through the dsp-nurho Github account. If you are accessing through your own, then be sure to log into the dsp-nurho Github account to give yourself push permissions unless you want to send frequent pull requests. If you don't know what pull requests are, then I suggest you take this time to familiarize yourself with StackOverflow. It's a great resource. Second, there is the method of working with Github. Github has a concept called _branches_. Each branch represents a different state of the project. Typically, with two Webmasters, there will 3 branches. `master`, `[name_of_webmaster_1]`, and `[name_of_webmaster_2]`. Here is the workflow. First, copy the contents of master onto each webmaster's branch. You can do this with
+```
+git branch new-feature-webmaster-1 (this makes the branch)
+git checkout new-feature-webmaster-1 (this switches you over to the branch)
+```
+You work on your own branch to complete a feature so that half-completed code doesn't get pushed online. When it is finally ready, switch back to the `master` branch and `merge` the changes. 
+```
+git checkout master
+git merge new-feature-webmaster-1
+```
+You may get merge conflicts, which occurs when multiple people have accessed and changed the same part of a file to different things. To resolve this, you must open the conflicted files and find the <<<< ====== and >>>> tags. These will indicate the content of each version. Github's Client has a built-in UI (User Interface) for solving this, as does Atlassian's Git Client. Overall, Git will take a while to get used to. However, it is far more beneficial than detrimental, especially once you master and understand how it works. Remember, the internet is your friend.  
+
+WorkFlow:
+
+Basic JavaScript:
+
 ***
 
 **Advanced**:
