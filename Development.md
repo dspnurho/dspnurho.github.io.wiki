@@ -101,6 +101,16 @@ JavaScript is in charge of defining logic for the website, and can actually be u
 ***
 
 **Advanced**:
+At this point, you should have a solid knowledge of how to use the command line on a *nix System, as well as a decent knowledge of HTML/CSS, with perhaps some JavaScript. Just in case, here are two extremely useful linux commands:
+```
+grep -r "name" .
+```
+```
+find . -name "*.html"
+```
+The first command, ```grep```, will search the CONTENTS of files for the string "name". The ```-r``` flag means that it will search recursively. For more information, please refer to Sean's guide on the sidebar or type ```man grep``` into Terminal. Next, the ```find``` command will search through the NAMES of files. For instance, the ```*``` indicates that any string of any length can go there, and will return all results that end with ```.html```. 
+
+Other useful tips at this point are IDE's. IDE stands for Integrated Development Environment, and will allow you to develop much more quickly and also help you debug your code. I highly recommend WebStorm, made by JetBrains. At this point, you should try creating pages and sites of your own or even optimizing code and adding new features. Congratulations! 
 
 ***
 
