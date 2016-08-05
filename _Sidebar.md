@@ -6,6 +6,7 @@
 5. [Homebrew](http://brew.sh/)
 6. [Shell Commands](http://csiflabs.cs.ucdavis.edu/~ssdavis/40/UNIX%20Lecture%20Notes%20(BASH).pdf)
 7. [How Git Works](http://pcottle.github.io/learnGitBranching/?NODEMO)
+8. [Github Flow](https://guides.github.com/introduction/flow/)
 
 ***
 
