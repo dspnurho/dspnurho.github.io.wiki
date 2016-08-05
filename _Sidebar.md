@@ -10,6 +10,11 @@
 ***
 
 ## History
+* Fall 2016 
+  * Directors of Technology: [Vincent Yang](https://www.linkedin.com/in/vinyang), [Kyle Wong](https://www.linkedin.com/in/kyleywong), [Louie Chen](https://www.linkedin.com/in/chenlouie)
+  * Marketing Directory [Jessica Ngai](https://www.linkedin.com/in/jesssicangai)
+  * Creative Director [Mary Serafin](https://www.linkedin.com/in/mlserafin)
+  * Digital Marketing Chair [Daisy Long](https://www.linkedin.com/in/daisylong)
 * Winter/Spring 2016 [Initial Creation]
   * Directors of Technology (Renamed from Webmaster): [Vincent Yang](https://www.linkedin.com/in/vinyang) and Sarah Tao
   * Marketing Director: [Mary Serafin](https://www.linkedin.com/in/mlserafin)
