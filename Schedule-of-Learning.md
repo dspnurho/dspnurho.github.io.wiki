@@ -8,3 +8,5 @@ This is a rough outline for new Directors of Technology to familiarize themselve
 | 7-8          | API/Scraping       | FCC/BeautifulSoup/Scrapy            |Interaction/Info      |
 | 9-10         | Node.js            | FCC            |Core Backend     |
 | 11+          | Express/Serverside | Google/FCC          |Backend             |
+
+While this is happening, the new Directors of Technology should be added to the dspnurho Github Organization. 
